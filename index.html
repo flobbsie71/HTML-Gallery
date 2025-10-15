@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pure CSS Gallery (10 Images)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header id="gallery">
+    <h1>Image Gallery</h1>
+    <p>Click any image to view it full size.</p>
+  </header>
+
+  <main class="gallery">
+    <figure class="thumb">
+      <a href="#img1"><img src="civic1.jpg" alt="Thumbnail 1 - Puppy" loading="lazy"></a>
+    </figure>
+    <figure class="thumb">
+      <a href="#img2"><img src="civic2.avif" alt="Thumbnail 2 - Mountain" loading="lazy"></a>
+    </figure>
+    <figure class="thumb">
+      <a href="#img3"><img src="civic3.jpg" alt="Thumbnail 3 - River" loading="lazy"></a>
+    </figure>
+    <figure class="thumb">
+      <a href="#img4"><img src="civic4.webp" alt="Thumbnail 4 - Dog" loading="lazy"></a>
+    </figure>
+    <figure class="thumb">
+      <a href="#img5"><img src="civic5.webp" alt="Thumbnail 5 - Forest" loading="lazy"></a>
+    </figure>
+  </main>
+
+  <!-- Lightbox overlays -->
+  <section id="img1" class="lightbox" aria-labelledby="cap1">
+    <div class="lb-inner">
+      <a class="lb-close" href="#gallery" aria-label="Close">Close ✕</a>
+      <a class="lb-prev" href="#img10" aria-label="Previous">‹ Prev</a>
+      <img class="lb-img" src="civic1.jpg" alt="Puppy in a field">
+      <a class="lb-next" href="#img2" aria-label="Next">Next ›</a>
+      <figcaption id="cap1" class="lb-caption">Red Civic</figcaption>
+    </div>
+  </section>
+
+  <section id="img2" class="lightbox" aria-labelledby="cap2">
+    <div class="lb-inner">
+      <a class="lb-close" href="#gallery">Close ✕</a>
+      <a class="lb-prev" href="#img1">‹ Prev</a>
+      <img class="lb-img" src="civic2.avif" alt="Snowy mountain">
+      <a class="lb-next" href="#img3">Next ›</a>
+      <figcaption id="cap2" class="lb-caption">Silver civic</figcaption>
+    </div>
+  </section>
+
+  <section id="img3" class="lightbox" aria-labelledby="cap3">
+    <div class="lb-inner">
+      <a class="lb-close" href="#gallery">Close ✕</a>
+      <a class="lb-prev" href="#img2">‹ Prev</a>
+      <img class="lb-img" src="civic3.jpg" alt="River between trees">
+      <a class="lb-next" href="#img4">Next ›</a>
+      <figcaption id="cap3" class="lb-caption">Blue Si</figcaption>
+    </div>
+  </section>
+
+  <section id="img4" class="lightbox" aria-labelledby="cap4">
+    <div class="lb-inner">
+      <a class="lb-close" href="#gallery">Close ✕</a>
+      <a class="lb-prev" href="#img3">‹ Prev</a>
+      <img class="lb-img" src="civic4.webp" alt="Close-up of a dog">
+      <a class="lb-next" href="#img5">Next ›</a>
+      <figcaption id="cap4" class="lb-caption">Customized Blue Civic</figcaption>
+    </div>
+  </section>
+
+  <section id="img5" class="lightbox" aria-labelledby="cap5">
+    <div class="lb-inner">
+      <a class="lb-close" href="#gallery">Close ✕</a>
+      <a class="lb-prev" href="#img4">‹ Prev</a>
+      <img class="lb-img" src="civic5.webp" alt="Forest sunlight">
+      <a class="lb-next" href="#img6">Next ›</a>
+      <figcaption id="cap5" class="lb-caption">White Civic Si</figcaption>
+    </div>
+  </section>
+
+
+  <footer class="footnote">
+    Click on the images to see larger versions.
+  </footer>
+</body>
+</html>
+
